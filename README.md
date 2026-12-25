@@ -8,7 +8,7 @@ A port of the Fabric mod [ItemSwapper](https://modrinth.com/mod/itemswapper) by 
 
 **This is a 1:1 port, not a lookalike.** It is translated from the original mod's own source code, not a new mod inspired by it. The goal is that you get the same mod people play on Fabric: the same features, the same screens and the same settings. Anything that still differs is listed under [Differences from the Fabric mod](#differences-from-the-fabric-mod).
 
-![Oak wood in all its shapes](screenshots/wheel2.jpg)
+![Hold R, move to the block you want, let go](screenshots/wheel.gif)
 
 ## Download
 
@@ -55,8 +55,11 @@ With ItemSwapper you hold R. A palette opens around what is in your hand. With o
 
 Taken in game with this port, on Minecraft 26.4.1.
 
-![Stone bricks and their relatives](screenshots/wheel.jpg)
-*Stone bricks and their relatives*
+![Every shape of the block in your hand](screenshots/palette.jpg)
+*Every shape of the block in your hand*
+
+![Oak wood in all its shapes](screenshots/wheel2.jpg)
+*Oak wood in all its shapes*
 
 ![The settings screen](screenshots/config.jpg)
 *The settings screen*
